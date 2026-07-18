@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardBackgroundColor="@color/dark_surface_light"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <EditText
+            android:id="@+id/etPartTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Part Title"
+            android:inputType="text"
+            android:textColor="@color/white"
+            android:textColorHint="@color/text_secondary"
+            android:background="@android:color/transparent"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/btnRemovePart"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/labelWatched"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Watched:"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etPartTitle" />
+
+        <EditText
+            android:id="@+id/etWatched"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:hint="0"
+            android:inputType="number"
+            android:textColor="@color/accent_color"
+            android:textColorHint="@color/text_secondary"
+            android:background="@android:color/transparent"
+            android:textAlignment="center"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@+id/labelWatched"
+            app:layout_constraintStart_toEndOf="@+id/labelWatched"
+            app:layout_constraintTop_toTopOf="@+id/labelWatched" />
+
+        <TextView
+            android:id="@+id/labelSlash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="/"
+            android:textColor="@color/text_secondary"
+            app:layout_constraintBottom_toBottomOf="@+id/etWatched"
+            app:layout_constraintStart_toEndOf="@+id/etWatched"
+            app:layout_constraintTop_toTopOf="@+id/etWatched" />
+
+        <EditText
+            android:id="@+id/etTotal"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:hint="12"
+            android:inputType="number"
+            android:textColor="@color/white"
+            android:textColorHint="@color/text_secondary"
+            android:background="@android:color/transparent"
+            android:textAlignment="center"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@+id/labelSlash"
+            app:layout_constraintStart_toEndOf="@+id/labelSlash"
+            app:layout_constraintTop_toTopOf="@+id/labelSlash" />
+
+        <ImageButton
+            android:id="@+id/btnRemovePart"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@android:drawable/ic_menu_delete"
+            app:tint="#FF5252" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme for SearchView to make it visible on dark -->
+    <style name="SearchViewTheme" parent="ThemeOverlay.AppCompat.Dark">
+        <item name="android:editTextColor">@color/white</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="colorControlNormal">@color/accent_color</item>
+        <!-- The textSize might need to be applied to the search_src_text internally,
+             but setting it here is a good start. -->
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Overlay for Dropdown Popups -->
+    <style name="PopupOverlay" parent="ThemeOverlay.MaterialComponents.AutoCompleteTextView.OutlinedBox">
+        <item name="colorSurface">@color/dark_surface_light</item>
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+</resources>
